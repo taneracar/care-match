@@ -1,0 +1,44 @@
+{
+  "name": "care-match",
+  "version": "1.0.0",
+  "description": "GraphQL API + React UI that matches psychiatry patients to licensed, in-network providers and books visits without double booking (synthetic data).",
+  "scripts": {
+    "api": "node server/main.ts",
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p .",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "dev:all": "node scripts/dev.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.2",
+    "dataloader": "^2.2.3",
+    "graphql": "^17.1.0",
+    "graphql-yoga": "^6.1.1",
+    "luxon": "^3.7.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.65",
+    "@testing-library/react": "^16.3.3",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^29.1.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  }
+}
